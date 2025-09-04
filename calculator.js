@@ -159,7 +159,7 @@ class SimpleCalculator {
             return null;
         }
 
-        return result;
+        return `= `+ result;
     }
 
     updateDisplayExpression() {
